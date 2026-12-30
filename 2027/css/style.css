@@ -570,6 +570,12 @@ margin-bottom:30px;
     break-inside: auto;
 }
 
+.card ul.student-list {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    column-gap: 32px;
+}
+
 @media (max-width: 900px) {
     .committee-header h1 {
         font-size: 2.3rem;
@@ -583,6 +589,10 @@ margin-bottom:30px;
 
     .card ul.long-list {
         columns: 1;
+    }
+
+    .card ul.student-list {
+        grid-template-columns: 1fr;
     }
 }
 
@@ -724,6 +734,14 @@ line-height:1.8;
 
 .abstract-cta .easychair-btn {
   color: #9a3412;
+}
+
+.audience-cta {
+  background: linear-gradient(135deg, #065f46, #10b981);
+}
+
+.audience-cta .easychair-btn {
+  color: #047857;
 }
 
 .cta-card h3 {
@@ -995,6 +1013,23 @@ transition: transform 0.2s ease;
   overflow-x: auto;
   border: 1px solid #e4eaf4;
   border-radius: 12px;
+}
+
+#registration .extra-page-fee {
+  margin-top: 16px;
+  padding: 14px 18px;
+  background: #fff8e8;
+  border-left: 4px solid #e5a100;
+  border-radius: 8px;
+  color: #563d00;
+}
+
+#registration .extra-page-fee p {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 8px 16px;
+  margin: 0;
 }
 
 #registration .fee-table {
